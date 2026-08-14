@@ -9,5 +9,5 @@ pub fn reverse(buffer: []u8, s: []const u8) []u8 {
 
 pub fn main() void {
     const buffer: [32]u8 = undefined;
-    assert(std.mem.eql(u8, reverse(buffer, "asd"), "dsa"));
+    assert(std.mem.eql(u8, reverse(&buffer, "asd"), "dsa"));
 }
